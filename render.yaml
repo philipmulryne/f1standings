@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: baku-clinch
+    env: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run baku_clinch_app_v2.py --server.address 0.0.0.0 --server.port $PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.11.9

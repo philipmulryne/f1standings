@@ -1,0 +1,10 @@
+[server]
+headless = true
+address = "0.0.0.0"
+enableCORS = false
+enableXsrfProtection = true
+# If serving behind a reverse proxy under a path, set:
+# baseUrlPath = "baku-clinch"
+
+[browser]
+gatherUsageStats = false
